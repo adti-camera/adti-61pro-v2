@@ -12,6 +12,14 @@ The official product page states a built-in multi-interface hot-shoe output for 
 - **Geotagging** — Built-in multi-interface hot-shoe output for PPK. Direct EXIF geotagging / MAVLink support is not stated on the product page — confirm with ADTi.
 - **Integration** — 120 × 80 × 42 mm, 12–28 V DC input.
 
+## Trigger and parameter settings
+
+- PWM triggering via an ADTi PWM module
+- GPIO triggering directly from the flight controller
+- No MAVLink serial triggering
+
+Set parameters with the buttons on the ADTi control screen.
+
 ## Documentation
 
 | Task | Resource |
